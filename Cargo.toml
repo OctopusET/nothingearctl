@@ -1,0 +1,17 @@
+[package]
+name = "nothingearctl"
+description = "Linux controller for Nothing Ear earbuds (Ear (2), Ear (3))"
+version = "0.1.0"
+edition = "2024"
+authors = ["Sungjoon Moon <sumoon@seoulsaram.org>"]
+license = "GPL-3.0-or-later"
+readme = "README.md"
+
+# Based on ear2ctl by Bharadwaj Raju <https://gitlab.com/bharadwaj-raju/ear2ctl/>
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+bluer = { version = "0.17.4", features = ["bluetoothd", "rfcomm"] }
+clap = { version = "4.6.1", features = ["derive"] }
+tokio = { version = "1.52.3", features = ["macros", "rt", "io-util", "time"] }
