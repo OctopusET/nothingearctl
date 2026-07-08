@@ -20,7 +20,11 @@ This is unofficial, not endorsed by Nothing. There is no warranty. Licensed as G
 
 ## Install
 
-If you have Rust installed, build from source:
+```sh
+cargo install nothingearctl
+```
+
+Or build from source:
 
 ```sh
 cargo install --path .
