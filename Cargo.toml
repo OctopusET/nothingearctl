@@ -6,6 +6,9 @@ edition = "2024"
 authors = ["Sungjoon Moon <sumoon@seoulsaram.org>"]
 license = "GPL-3.0-or-later"
 readme = "README.md"
+repository = "https://github.com/OctopusET/nothingearctl"
+keywords = ["nothing", "earbuds", "bluetooth", "anc", "rfcomm"]
+categories = ["command-line-utilities", "hardware-support"]
 
 # Based on ear2ctl by Bharadwaj Raju <https://gitlab.com/bharadwaj-raju/ear2ctl/>
 
